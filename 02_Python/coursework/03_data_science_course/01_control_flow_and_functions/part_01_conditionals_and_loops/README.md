@@ -32,4 +32,26 @@ A Python program simulating an airport baggage check-in process for 10 passenger
 
 ---
 
+### 02. Bank Card Payment Validation
+
+**File:** `Bank_Card_Payment_Validation.py`
+
+A Python program simulating a bank card payment validation process. It checks card status, validates payment amounts, verifies balance and daily spending limits, and determines whether additional payment confirmation is required. It also demonstrates different conditional branching approaches and dynamic string formatting methods.
+
+#### Topics Covered
+
+- **Python Fundamentals:** variables, constants, data types, and Boolean values.
+- **Operators:** arithmetic, comparison, and logical operators.
+- **Conditional Logic:** independent `if` statements, `if / elif / else`, and sequential condition evaluation.
+- **Dynamic Strings:** f-strings, `.format()` method, and `%` string formatting.
+- **Output:** displaying payment results using `print()`.
+
+#### Practical Skills
+
+- Validating card status and payment amounts.
+- Checking available balance and daily spending limits.
+- Implementing independent conditions and mutually exclusive branches.
+- Understanding the difference between multiple `if` statements and `if / elif / else`.
+- Creating dynamic messages using three different string formatting methods.
+
 *More assignments will be added as the course progresses.*
