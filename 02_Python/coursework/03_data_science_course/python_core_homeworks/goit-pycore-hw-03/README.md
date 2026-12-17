@@ -8,7 +8,7 @@ Practical Python assignments covering date and time operations, random number ge
 
 ### 01. Calculate Days Between Dates
 
-**File:** `task_1.py`
+**File:** `HW_3.1.py`
 
 A Python program that calculates the number of days between a given date and the current date. It accepts a date in `YYYY-MM-DD` format, converts it into a date object, calculates the difference, and handles invalid date formats using exception handling.
 
@@ -32,7 +32,7 @@ A Python program that calculates the number of days between a given date and the
 
 ### 02. Generate Lottery Numbers
 
-**File:** `task_2.py`
+**File:** `HW_3.2.py`
 
 A Python program that generates a set of unique random numbers for a lottery within a specified range. It validates input parameters, ensures that the requested quantity of numbers is available within the given range, and returns the generated numbers sorted in ascending order.
 
@@ -58,7 +58,7 @@ A Python program that generates a set of unique random numbers for a lottery wit
 
 ### 03. Normalize Phone Numbers
 
-**File:** `task_3.py`
+**File:** `HW_3.3.py`
 
 A Python program that normalizes Ukrainian phone numbers into a standardized format suitable for SMS distribution. It removes unnecessary characters using regular expressions, keeps only digits, and adds the appropriate Ukrainian country code (`+38`).
 
